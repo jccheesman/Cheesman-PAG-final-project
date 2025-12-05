@@ -1,6 +1,6 @@
 Julia Cheesman
 GEOS_F636 - Programming and Automation for Geoscientists
-Final Project - Analysis of Bulk Fuel Facility Site in Alaksa
+Final Project - Analysis of Bulk Fuel Facility Site in Alaska
 
 This project contains:
 - Project Jupyter Notebook
